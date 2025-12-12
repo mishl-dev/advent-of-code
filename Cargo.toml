@@ -1,0 +1,67 @@
+[package]
+name = "aoc"
+version = "25.12.25"
+edition = "2024"
+default-run = "aoc"
+
+[dependencies]
+anyhow = "1.0.100"
+chrono = "0.4.42"
+clap = "4.5.53"
+dotenvy = "0.15.7"
+itertools = "0.14.0"
+nalgebra = "0.34.1"
+rayon = "1.11.0"
+reqwest = { version = "0.12.24", features = ["blocking"] }
+wide = "1.0.2"
+
+[package.metadata.rustflags]
+rustflags = ["-A", "unused-variables"]
+
+[[bin]]
+name = "2025-day01"
+path = "src/bin/2025/day01.rs"
+
+[[bin]]
+name = "2025-day02"
+path = "src/bin/2025/day02.rs"
+
+[[bin]]
+name = "2025-day03"
+path = "src/bin/2025/day03.rs"
+
+[[bin]]
+name = "2025-day04"
+path = "src/bin/2025/day04.rs"
+
+[[bin]]
+name = "2025-day05"
+path = "src/bin/2025/day05.rs"
+
+[[bin]]
+name = "2025-day06"
+path = "src/bin/2025/day06.rs"
+
+[[bin]]
+name = "2025-day07"
+path = "src/bin/2025/day07.rs"
+
+[[bin]]
+name = "2025-day08"
+path = "src/bin/2025/day08.rs"
+
+[[bin]]
+name = "2025-day09"
+path = "src/bin/2025/day09.rs"
+
+[[bin]]
+name = "2025-day10"
+path = "src/bin/2025/day10.rs"
+
+[[bin]]
+name = "2025-day11"
+path = "src/bin/2025/day11.rs"
+
+[[bin]]
+name = "2025-day12"
+path = "src/bin/2025/day12.rs"

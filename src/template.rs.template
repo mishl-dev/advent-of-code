@@ -1,0 +1,59 @@
+use anyhow::Result; // error handling
+use aoc::get_input; // simplifying input parsing
+use std::time::Instant; // benchmarking
+// use nalgebra::Vector3; // math
+// use wide::u16x8;; // fast SIMD operations
+
+struct Input {
+    instructions: Vec<(char, i64)>,
+}
+
+fn parse(input: &str) -> Input {
+    let instructions = input
+        .lines()
+        .map(|line| line.trim())
+        .filter(|line| !line.is_empty())
+        .map(|line| {
+            let dir = line.chars().next().unwrap();
+            let val: i64 = line[1..].parse().unwrap();
+            (dir, val)
+    })
+        .collect();
+    Input { instructions }
+}
+
+fn main() -> Result<()> {
+    let input_data = get_input(YEAR, DAY)?;
+    
+    let parse_start = Instant::now();
+    let input = parse(&input_data);
+    let parse_time = parse_start.elapsed();
+    
+    println!("--- Day DAY ---");
+    
+    let part1_start = Instant::now();
+    let part1_result = part1(&input);
+    let part1_time = part1_start.elapsed();
+    println!("Part 1: {} (took {:?})", part1_result, part1_time);
+    
+    let part2_start = Instant::now();
+    let part2_result = part2(&input);
+    let part2_time = part2_start.elapsed();
+    println!("Part 2: {} (took {:?})", part2_result, part2_time);
+    
+    println!("\nTimings:");
+    println!("  Parse: {:?}", parse_time);
+    println!("  Part 1: {:?}", part1_time);
+    println!("  Part 2: {:?}", part2_time);
+    println!("  Total: {:?}", parse_time + part1_time + part2_time);
+    
+    Ok(())
+}
+
+fn part1(input: &Input) -> usize {
+    0
+}
+
+fn part2(input: &Input) -> usize {
+    0
+}
